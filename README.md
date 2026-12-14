@@ -14,7 +14,7 @@ An interactive countdown timer for GTA VI's release, featuring a dynamic audio v
 
 ## Tech Stack
 
-- Next.js 14
+- Next.js 15
 - TypeScript
 - Tailwind CSS
 - Framer Motion
