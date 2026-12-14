@@ -36,4 +36,12 @@ npm run dev
 
 ## Credits
 
-Created by [Waseem Anjum](https://waseemanjum.com/)
+Created by [Waseem Anjum](https://fabwaseem.com).
+
+## Notes
+
+The target date is hard-coded in `app/page.tsx` (26 May 2026) and has not been updated since, so the countdown no longer reflects the current release schedule. This is an unofficial fan project, not affiliated with Rockstar Games or Take-Two.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
